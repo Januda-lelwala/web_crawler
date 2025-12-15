@@ -2,3 +2,7 @@ requests[socks]
 beautifulsoup4
 PySocks
 lxml
+torch
+transformers
+scikit-learn
+numpy
